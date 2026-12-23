@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://noyacode.github.io/en/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noyacode.github.io/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/en/about/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/about/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/en/projects/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/en/projects/ai-drone-flight/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/ai-drone-flight/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/ai-drone-flight/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/en/projects/dead-by-ai/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/dead-by-ai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/dead-by-ai/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/en/projects/dwarf-arena/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/dwarf-arena/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/dwarf-arena/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/en/projects/geostorm/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/geostorm/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/geostorm/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/en/projects/gravity-strikers/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/gravity-strikers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/gravity-strikers/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/en/projects/inazuma-vfx/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/inazuma-vfx/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/inazuma-vfx/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/en/projects/lost-rider/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/lost-rider/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/lost-rider/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/en/projects/on-vous-rappellera/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/on-vous-rappellera/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/on-vous-rappellera/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/en/projects/pandor-engine/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/pandor-engine/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/pandor-engine/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/en/projects/rank-it/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/rank-it/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/rank-it/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/en/projects/rl-tanks/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/rl-tanks/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/rl-tanks/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/en/projects/rocket-royal/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/rocket-royal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/rocket-royal/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/en/projects/supaflipman/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/supaflipman/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/supaflipman/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/en/projects/tryp-fpv/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/tryp-fpv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/tryp-fpv/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/en/projects/valobrain/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/valobrain/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/valobrain/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/en/projects/vfx-viewer/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/vfx-viewer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/vfx-viewer/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/en/projects/whim-of-the-gods/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/whim-of-the-gods/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/whim-of-the-gods/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/fr/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noyacode.github.io/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/fr/about/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/about/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/fr/projects/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/fr/projects/ai-drone-flight/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/ai-drone-flight/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/ai-drone-flight/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/fr/projects/dead-by-ai/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/dead-by-ai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/dead-by-ai/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/fr/projects/dwarf-arena/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/dwarf-arena/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/dwarf-arena/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/fr/projects/geostorm/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/geostorm/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/geostorm/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/fr/projects/gravity-strikers/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/gravity-strikers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/gravity-strikers/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/fr/projects/inazuma-vfx/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/inazuma-vfx/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/inazuma-vfx/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/fr/projects/lost-rider/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/lost-rider/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/lost-rider/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/fr/projects/on-vous-rappellera/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/on-vous-rappellera/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/on-vous-rappellera/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/fr/projects/pandor-engine/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/pandor-engine/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/pandor-engine/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/fr/projects/rank-it/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/rank-it/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/rank-it/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/fr/projects/rl-tanks/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/rl-tanks/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/rl-tanks/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/fr/projects/rocket-royal/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/rocket-royal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/rocket-royal/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/fr/projects/supaflipman/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/supaflipman/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/supaflipman/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/fr/projects/tryp-fpv/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/tryp-fpv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/tryp-fpv/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/fr/projects/valobrain/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/valobrain/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/valobrain/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/fr/projects/vfx-viewer/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/vfx-viewer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/vfx-viewer/"/>
+  </url>
+  <url>
+    <loc>https://noyacode.github.io/fr/projects/whim-of-the-gods/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noyacode.github.io/fr/projects/whim-of-the-gods/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noyacode.github.io/en/projects/whim-of-the-gods/"/>
+  </url>
+</urlset>
